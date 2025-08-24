@@ -31,7 +31,14 @@
 
 ## 📂 Project Setup
 
-### 1️⃣ Clone the Repository
+###  Clone the Repository
 ```bash
-git clone https://github.com/your-username/commodities-management.git
-cd commodities-management
+```
+### Install Dependencies
+```npm install
+```
+### Run Development Server
+```npm run dev
+```
+### Build for Production
+```npm run build
