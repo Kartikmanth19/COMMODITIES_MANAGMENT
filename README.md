@@ -1,12 +1,37 @@
-# React + Vite
+# 🛒 Commodities Management
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🔑 Demo Credentials
 
-Currently, two official plugins are available:
+- **Manager**  
+  📧 Email: `manager@sys.com`  
+  🔑 Password: `manager`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Store Keeper**  
+  📧 Email: `store@sys.com`  
+  🔑 Password: `store`
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+- 👤 Role-based dashboard and product management  
+- 🌗 Light/Dark mode toggle  
+- 🔒 Secure session storage  
+- 📦 Add / Edit / Manage products  
+- 📱 Responsive design  
+
+---
+
+## 🛠️ Tech Stack
+- [React](https://react.dev/) – Frontend library  
+- [Vite](https://vitejs.dev/) – Build tool  
+- [JavaScript (ES6+)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)  
+- [CSS / Inline Styling] for UI  
+
+---
+
+## 📂 Project Setup
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/your-username/commodities-management.git
+cd commodities-management
