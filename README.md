@@ -30,15 +30,19 @@
 ---
 
 ## 📂 Project Setup
-
+```
 ###  Clone the Repository
 ```bash
+```
 ```
 ### Install Dependencies
 ```npm install
 ```
+```
 ### Run Development Server
 ```npm run dev
 ```
+```
 ### Build for Production
 ```npm run build
+
