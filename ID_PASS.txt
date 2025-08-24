@@ -1,0 +1,12 @@
+# Commodities Management
+
+## Demo Credentials
+
+- **Manager:** manager@sys.com / manager
+- **Store Keeper:** store@sys.com / store
+
+## Features
+
+- Role-based dashboard and product management
+- Light/Dark mode toggle
+- Secure session storage
